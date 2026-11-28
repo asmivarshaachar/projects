@@ -32,7 +32,11 @@ with the people sitting around.
 
 Made by us in Blender for this project.
 
-<!-- model renders -->
+| Taxi | Street buildings |
+|---|---|
+| ![Taxi](images/taxi.png) | ![Street buildings](images/street.png) |
+
+![Café sign, laundry shelf, detergent, folded clothes, basket and plant](images/props.png)
 
 ## Screenshots and videos
 
