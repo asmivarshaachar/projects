@@ -1,43 +1,76 @@
-# Spin & Sip VR Café
+# Spin & Sip – Laundry + Café
 
-A virtual reality café and laundromat made in Unity for Meta Quest. You arrive by taxi, step out in front of the
-**Spin & Sip** sign, walk into the café and run a shift: make coffee, serve customers, wash laundry and chat
-with the people sitting around.
+**Spin & Sip** started as an idea for a real business: a laundromat and a café under one roof. While your
+clothes are in the wash, you sit down with a coffee, meet people and relax instead of waiting around.
 
-> This repository is a showcase only. The Unity project and source files are not included.
+To show what the shop could feel like, we built it as an interactive virtual reality experience in Unity for
+Meta Quest, and made our own models for it in Blender.
 
-## What you can do in the game
+> This repository is a showcase only. The Unity project is not included.
 
-- **Taxi intro** – ride in the front seat of a taxi down a street, stop outside the café and walk in through
-  a glass door that swings open as you approach.
-- **Coffee machine** – walk up to the machine, pick a drink (espresso and others) and watch it pour into the cup.
-- **Serving customers** – customers walk in one at a time, order at the counter and react to what you serve.
-  Grab the cup and put it down in front of them to serve it.
-- **Cashier counter** – order a drink and a donut from the counter panel and pick it up yourself.
-- **Laundry** – load dirty clothes from the basket into a washing machine, run it, and take out clean clothes.
-- **Talking to people** – walk up to anyone in the café, pick a reply in their chat bubble, and they answer
-  and gesture back.
-- **Living café** – people sit, chat in turns, use their phones, get up and stroll around.
-- **Checklist** – a small floating note tells you what to do next and disappears once you have read it.
-- **Shift timer and score** – a five minute shift with a score for every order you get right.
+![Spin & Sip sign](images/sign.png)
+
+## The experience
+
+You visit Spin & Sip as a customer.
+
+- **Arrive by taxi** – ride in the front seat of a taxi down the street, stop outside the shop and step out
+  in front of the Spin & Sip sign. The glass door swings open as you walk up.
+- **Do your laundry** – take your clothes from the basket, load them into a washing machine and start it.
+  Dirty clothes come out clean and bright.
+- **Get a coffee** – order a drink and a donut at the counter, or walk up to the coffee machine, pick a drink
+  and watch it pour into your cup.
+- **Meet people** – the café is full of people sitting, chatting, scrolling their phones and walking around.
+  Walk up to anyone, pick something to say in their chat bubble, and they answer and gesture back.
+- **Gentle hints** – a small floating note tells you what you can do next and fades away once you have read it.
+
+## Our Blender models
+
+All of these were made by us in Blender for Spin & Sip. The `.blend` files are in the [`blender`](blender) folder.
+
+### Taxi
+
+| Front | Back |
+|---|---|
+| ![Taxi front](images/taxi_front.png) | ![Taxi back](images/taxi_back.png) |
+
+The inside is fully modelled too: dashboard, gauges, steering wheel, seats and door panels, because you ride in
+the front seat at the start.
+
+![Taxi interior](images/taxi_interior.png)
+
+### Street
+
+![Street](images/street.png)
+
+| Building | Street lamp and tree |
+|---|---|
+| ![Building](images/street_building.png) | ![Street lamp and tree](images/street_lamp_tree.png) |
+
+### Coffee machines and cups
+
+![Coffee machine](images/coffee_machine.png)
+
+| Both machines | Cups, saucers and trays |
+|---|---|
+| ![Coffee machines](images/coffee_machines.png) | ![Cups](images/cups.png) |
+
+### Laundry props
+
+| Laundry shelf | Detergent |
+|---|---|
+| ![Laundry shelf](images/laundry_shelf.png) | ![Detergent](images/detergent.png) |
+
+| Basket and folded clothes | Plant |
+|---|---|
+| ![Basket](images/basket.png) | ![Plant](images/plant.png) |
 
 ## Built with
 
-- Unity (Universal Render Pipeline) with the XR Interaction Toolkit for Meta Quest
-- Blender for our own models: the taxi, the street with lamps, trees and buildings, the café sign,
-  laundry basket, detergent, folded clothes, laundry shelf and plants
-- C# for all gameplay
+- Unity (Universal Render Pipeline) and the XR Interaction Toolkit, for Meta Quest
+- Blender for our own models
+- C# for all the interactions
 
-## Our models
+## Video
 
-Made by us in Blender for this project.
-
-| Taxi | Street buildings |
-|---|---|
-| ![Taxi](images/taxi.png) | ![Street buildings](images/street.png) |
-
-![Café sign, laundry shelf, detergent, folded clothes, basket and plant](images/props.png)
-
-## Screenshots and videos
-
-<!-- media -->
+Coming soon.
