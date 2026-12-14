@@ -1,76 +1,21 @@
-# Spin & Sip – Laundry + Café
+# Varsha B S Acharya: Projects
 
-**Spin & Sip** started as an idea for a real business: a laundromat and a café under one roof. While your
-clothes are in the wash, you sit down with a coffee, meet people and relax instead of waiting around.
+Final-year BSc Computer Science student (Data Science major) at RV University, Bengaluru, with a professional elective in Extended Reality (AR/VR). I build VR apps for Meta Quest in Unity, make 3D models in Blender, and build machine learning models in Python.
 
-To show what the shop could feel like, we built it as an interactive virtual reality experience in Unity for
-Meta Quest, and made our own models for it in Blender.
+📧 asmivarsha.achar@gmail.com
 
-> This repository is a showcase only. The Unity project is not included.
+| Project | What it is | Built with |
+|---|---|---|
+| [VR Digital Twin for Smart Facility Monitoring](vr-digital-twin) | 🏆 **First Prize**, Build for Reality: AR & VR Project Presentation Day, RV University (Apr 2026). A VR facility twin for emergency-response training. Solo. | Unity 6, XR Interaction Toolkit, OpenXR, C#, Meta Quest 3S |
+| [Spin & Sip: VR Laundry Café](spin-and-sip) | A calm, social VR café where you do your laundry, pour a coffee and chat with guests. | Unity 6 (URP), XR Interaction Toolkit, Blender, C#, Meta Quest 3 |
+| [AR Furniture Placement & Customization](ar-furniture-placement) | A mobile AR app to place virtual furniture in a real room and adjust it. | Unity, C#, mobile AR |
+| [AR Face Filter App](ar-face-filter) | A mobile AR app that tracks your face and adds live filters. | Unity, C#, ARCore |
+| [AI-Based Lost & Found Object Matching](lost-and-found-ai) | Recognises a lost item from one photo and finds the most similar found items. 94.4% test accuracy. Team of 4. | Python, PyTorch, ResNet18 |
+| [Predicting Gaming Addiction with ML](gaming-addiction-ml) | Compared 4 models on 50,000 records; SVR was best (R² 0.80). Team of 2. | Python, scikit-learn |
+| [GatePass: QR Campus Entry App](gatepass) | Campus gate entry with rotating, phone-locked QR passes. Team of 2; I designed the UI. | Flutter |
+| [GlucoTwin: Health Digital Twin Concept](glucotwin) | A concept for warning of glucose spikes 2 hours ahead. Happiest Health Digital Twin Challenge 2026. | Concept and system design |
 
-![Spin & Sip sign](images/sign.png)
+## In progress
 
-## The experience
-
-You visit Spin & Sip as a customer.
-
-- **Arrive by taxi** – ride in the front seat of a taxi down the street, stop outside the shop and step out
-  in front of the Spin & Sip sign. The glass door swings open as you walk up.
-- **Do your laundry** – take your clothes from the basket, load them into a washing machine and start it.
-  Dirty clothes come out clean and bright.
-- **Get a coffee** – order a drink and a donut at the counter, or walk up to the coffee machine, pick a drink
-  and watch it pour into your cup.
-- **Meet people** – the café is full of people sitting, chatting, scrolling their phones and walking around.
-  Walk up to anyone, pick something to say in their chat bubble, and they answer and gesture back.
-- **Gentle hints** – a small floating note tells you what you can do next and fades away once you have read it.
-
-## Our Blender models
-
-All of these were made by us in Blender for Spin & Sip. The `.blend` files are in the [`blender`](blender) folder.
-
-### Taxi
-
-| Front | Back |
-|---|---|
-| ![Taxi front](images/taxi_front.png) | ![Taxi back](images/taxi_back.png) |
-
-The inside is fully modelled too: dashboard, gauges, steering wheel, seats and door panels, because you ride in
-the front seat at the start.
-
-![Taxi interior](images/taxi_interior.png)
-
-### Street
-
-![Street](images/street.png)
-
-| Building | Street lamp and tree |
-|---|---|
-| ![Building](images/street_building.png) | ![Street lamp and tree](images/street_lamp_tree.png) |
-
-### Coffee machines and cups
-
-![Coffee machine](images/coffee_machine.png)
-
-| Both machines | Cups, saucers and trays |
-|---|---|
-| ![Coffee machines](images/coffee_machines.png) | ![Cups](images/cups.png) |
-
-### Laundry props
-
-| Laundry shelf | Detergent |
-|---|---|
-| ![Laundry shelf](images/laundry_shelf.png) | ![Detergent](images/detergent.png) |
-
-| Basket and folded clothes | Plant |
-|---|---|
-| ![Basket](images/basket.png) | ![Plant](images/plant.png) |
-
-## Built with
-
-- Unity (Universal Render Pipeline) and the XR Interaction Toolkit, for Meta Quest
-- Blender for our own models
-- C# for all the interactions
-
-## Video
-
-Coming soon.
+- **Capstone: AI-Based Inverse Design of PLGA Nanoparticles for Personalized Drug Delivery** (team of 3, 2026–27): a digital twin that predicts drug release from nanoparticles and designs the best particle for a virtual patient. I am building its VR model.
+- **Review paper** (co-author, in preparation): *From Mechanistic Models to Patient-Calibrated Digital Twins: A Review of Computational and AI Methods for Drug Release from PLGA Nanoparticles.*
