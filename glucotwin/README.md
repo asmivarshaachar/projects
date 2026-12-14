@@ -2,6 +2,10 @@
 
 My solo entry (team "Uno") in the **Happiest Health Digital Twin Challenge 2026** on Unstop, October 2026.
 
+[![Watch the GlucoTwin video](https://img.youtube.com/vi/-KZf1KlB5NU/hqdefault.jpg)](https://youtu.be/-KZf1KlB5NU)
+
+▶️ [Watch the GlucoTwin video on YouTube](https://youtu.be/-KZf1KlB5NU)
+
 ## The idea
 
 India has about 101 million people with diabetes and 136 million with prediabetes (ICMR-INDIAB, 2023). For people with prediabetes, repeated glucose spikes after meals are an early warning sign, but a doctor sees them only a few times a year.
