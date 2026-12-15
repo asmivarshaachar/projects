@@ -3,8 +3,8 @@
 **Spin & Sip** started as an idea for a real business: a laundromat and a café under one roof. While your
 clothes are in the wash, you sit down with a coffee, meet people and relax instead of waiting around.
 
-To show what the shop could feel like, we built it as an interactive virtual reality experience in Unity for
-Meta Quest, and made our own models for it in Blender.
+To show what the shop could feel like, I built it solo as an interactive virtual reality experience in Unity for
+Meta Quest, and made my own models for it in Blender.
 
 > This repository is a showcase only. The Unity project is not included.
 
@@ -38,9 +38,9 @@ You visit Spin & Sip as a customer.
 |---|---|
 | ![Talking to a guest](gameplay/talking_to_guest.jpg) | ![Guests at a booth](gameplay/guests_at_booth.jpg) |
 
-## Our Blender models
+## My Blender models
 
-All of these were made by us in Blender for Spin & Sip. The `.blend` files are in the [`blender`](blender) folder.
+All of these were made by me in Blender for Spin & Sip. The `.blend` files are in the [`blender`](blender) folder.
 
 ### Taxi
 
@@ -82,7 +82,7 @@ the front seat at the start.
 ## Built with
 
 - Unity (Universal Render Pipeline) and the XR Interaction Toolkit, for Meta Quest
-- Blender for our own models
+- Blender for my own models
 - C# for all the interactions
 
 ## Video
